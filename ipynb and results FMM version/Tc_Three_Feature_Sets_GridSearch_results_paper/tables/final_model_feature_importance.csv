@@ -1,0 +1,393 @@
+﻿Feature_set,Model,Feature,Feature_readable,Importance,Relative_importance,Signed_coefficient,Importance_type,Rank
+Stoichiometry,CatBoost,chemical__comp_La,Stoichiometric coefficient of La (O = 3),37.25533729970973,0.3725533729970975,,model_feature_importance,1
+Stoichiometry,CatBoost,chemical__comp_Sr,Stoichiometric coefficient of Sr (O = 3),21.934013922217986,0.21934013922218,,model_feature_importance,2
+Stoichiometry,CatBoost,chemical__comp_Mn,Stoichiometric coefficient of Mn (O = 3),8.134686660827125,0.0813468666082713,,model_feature_importance,3
+Stoichiometry,CatBoost,chemical__comp_Pr,Stoichiometric coefficient of Pr (O = 3),5.832246728415489,0.058322467284154925,,model_feature_importance,4
+Stoichiometry,CatBoost,required_physical__crystallite_size_nm,"Crystallite size, Dcryst (nm)",3.9620235793361473,0.0396202357933615,,model_feature_importance,5
+Stoichiometry,CatBoost,chemical__comp_Eu,Stoichiometric coefficient of Eu (O = 3),3.5982458136707227,0.035982458136707245,,model_feature_importance,6
+Stoichiometry,CatBoost,chemical__comp_Ca,Stoichiometric coefficient of Ca (O = 3),3.446981421190658,0.0344698142119066,,model_feature_importance,7
+Stoichiometry,CatBoost,chemical__comp_Ba,Stoichiometric coefficient of Ba (O = 3),2.9550604163751464,0.029550604163751482,,model_feature_importance,8
+Stoichiometry,CatBoost,required_physical__process_T_final_C,"Final annealing temperature, T_ann (°C)",2.5050949467853485,0.0250509494678535,,model_feature_importance,9
+Stoichiometry,CatBoost,chemical__comp_Ti,Stoichiometric coefficient of Ti (O = 3),1.618623454541283,0.01618623454541284,,model_feature_importance,10
+Stoichiometry,CatBoost,chemical__comp_Co,Stoichiometric coefficient of Co (O = 3),1.4042407554503373,0.01404240755450338,,model_feature_importance,11
+Stoichiometry,CatBoost,chemical__comp_Pb,Stoichiometric coefficient of Pb (O = 3),1.2071747133079456,0.012071747133079463,,model_feature_importance,12
+Stoichiometry,CatBoost,chemical__comp_Dy,Stoichiometric coefficient of Dy (O = 3),1.1590547991817024,0.011590547991817031,,model_feature_importance,13
+Stoichiometry,CatBoost,chemical__process_route_solid_state,Synthesis route: solid-state,0.9746994548479384,0.009746994548479389,,model_feature_importance,14
+Stoichiometry,CatBoost,chemical__comp_Fe,Stoichiometric coefficient of Fe (O = 3),0.6776717112521214,0.006776717112521219,,model_feature_importance,15
+Stoichiometry,CatBoost,chemical__comp_Cr,Stoichiometric coefficient of Cr (O = 3),0.6546364643432497,0.006546364643432501,,model_feature_importance,16
+Stoichiometry,CatBoost,chemical__comp_Ni,Stoichiometric coefficient of Ni (O = 3),0.5175606245822431,0.005175606245822434,,model_feature_importance,17
+Stoichiometry,CatBoost,chemical__comp_Nd,Stoichiometric coefficient of Nd (O = 3),0.44257518417150055,0.004425751841715008,,model_feature_importance,18
+Stoichiometry,CatBoost,chemical__comp_K,Stoichiometric coefficient of K (O = 3),0.3690706084940524,0.0036907060849405257,,model_feature_importance,19
+Stoichiometry,CatBoost,required_physical__missingindicator_process_T_final_C,T_ann missing (indicator),0.3160996956254292,0.003160996956254294,,model_feature_importance,20
+Stoichiometry,CatBoost,chemical__process_route_sol_gel,Synthesis route: sol-gel,0.2652617867926274,0.0026526178679262755,,model_feature_importance,21
+Stoichiometry,CatBoost,chemical__process_route_combustion,Synthesis route: combustion,0.24256994293583234,0.002425699429358325,,model_feature_importance,22
+Stoichiometry,CatBoost,chemical__comp_Na,Stoichiometric coefficient of Na (O = 3),0.16389444261889455,0.0016389444261889464,,model_feature_importance,23
+Stoichiometry,CatBoost,chemical__process_route_unknown,Synthesis route: not stated,0.10571125089423461,0.0010571125089423466,,model_feature_importance,24
+Stoichiometry,CatBoost,chemical__comp_Bi,Stoichiometric coefficient of Bi (O = 3),0.07580243281268345,0.000758024328126835,,model_feature_importance,25
+Stoichiometry,CatBoost,chemical__comp_Ru,Stoichiometric coefficient of Ru (O = 3),0.07338324628022487,0.0007338324628022491,,model_feature_importance,26
+Stoichiometry,CatBoost,chemical__comp_Al,Stoichiometric coefficient of Al (O = 3),0.027691651785890427,0.0002769165178589044,,model_feature_importance,27
+Stoichiometry,CatBoost,chemical__comp_Gd,Stoichiometric coefficient of Gd (O = 3),0.024840058645008066,0.0002484005864500808,,model_feature_importance,28
+Stoichiometry,CatBoost,chemical__comp_Ag,Stoichiometric coefficient of Ag (O = 3),0.024567142724461043,0.00024567142724461055,,model_feature_importance,29
+Stoichiometry,CatBoost,chemical__comp_V,Stoichiometric coefficient of V (O = 3),0.01837973157811341,0.0001837973157811342,,model_feature_importance,30
+Stoichiometry,CatBoost,chemical__comp_Sm,Stoichiometric coefficient of Sm (O = 3),0.007344129814371297,7.344129814371301e-05,,model_feature_importance,31
+Stoichiometry,CatBoost,chemical__process_route_other_route,Synthesis route: other,0.0053787268080330505,5.3787268080330536e-05,,model_feature_importance,32
+Stoichiometry,CatBoost,chemical__comp_Ho,Stoichiometric coefficient of Ho (O = 3),7.72019834212256e-05,7.720198342122565e-07,,model_feature_importance,33
+Stoichiometry,CatBoost,chemical__comp_Te,Stoichiometric coefficient of Te (O = 3),0.0,0.0,,model_feature_importance,34
+Stoichiometry,CatBoost,chemical__comp_In,Stoichiometric coefficient of In (O = 3),0.0,0.0,,model_feature_importance,35
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:covalent_radius_pyykko_triple,Maximum constituent-element: triple-bond covalent radius (Pyykkö),0.09235454350709915,0.09235453866624378,,model_feature_importance,1
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:num_d_valence,Stoichiometric weighted sum: number of d valence electrons,0.061811573803424835,0.06181157056350964,,model_feature_importance,2
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:gs_mag_moment,Stoichiometric weighted sum: ground-state DFT magnetic moment,0.05631394684314728,0.05631394389139567,,model_feature_importance,3
+XenonPy,XGBoost,chemical__xenonpy_average__ave:num_d_valence,Composition-weighted mean: number of d valence electrons,0.05013636499643326,0.05013636236848575,,model_feature_importance,4
+XenonPy,XGBoost,chemical__xenonpy_average__ave:num_d_unfilled,Composition-weighted mean: number of unfilled d states,0.04620163515210152,0.0462016327303968,,model_feature_importance,5
+XenonPy,XGBoost,chemical__xenonpy_variance__var:en_pauling,Composition-weighted variance: electronegativity (Pauling),0.042645663022994995,0.0426456607876801,,model_feature_importance,6
+XenonPy,XGBoost,chemical__xenonpy_average__ave:num_s_unfilled,Composition-weighted mean: number of unfilled s states,0.029722629114985466,0.02972262755704426,,model_feature_importance,7
+XenonPy,XGBoost,chemical__xenonpy_average__ave:sound_velocity,Composition-weighted mean: speed of sound,0.029334157705307007,0.029334156167727915,,model_feature_importance,8
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:sound_velocity,Stoichiometric weighted sum: speed of sound,0.02846577949821949,0.028465778006157308,,model_feature_importance,9
+XenonPy,XGBoost,chemical__xenonpy_average__ave:bulk_modulus,Composition-weighted mean: bulk modulus,0.027194704860448837,0.0271947034350113,,model_feature_importance,10
+XenonPy,XGBoost,chemical__xenonpy_average__ave:gs_mag_moment,Composition-weighted mean: ground-state DFT magnetic moment,0.020692050457000732,0.0206920493724063,,model_feature_importance,11
+XenonPy,XGBoost,chemical__xenonpy_average__ave:num_f_unfilled,Composition-weighted mean: number of unfilled f states,0.01960640400648117,0.01960640297879198,,model_feature_importance,12
+XenonPy,XGBoost,chemical__xenonpy_average__ave:lattice_constant,Composition-weighted mean: lattice constant,0.017530525103211403,0.017530524184331472,,model_feature_importance,13
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:bulk_modulus,Stoichiometric weighted sum: bulk modulus,0.016735458746552467,0.01673545786934673,,model_feature_importance,14
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:fusion_enthalpy,Maximum constituent-element: enthalpy of fusion,0.014948070049285889,0.01494806926576791,,model_feature_importance,15
+XenonPy,XGBoost,chemical__xenonpy_variance__var:fusion_enthalpy,Composition-weighted variance: enthalpy of fusion,0.014355854131281376,0.014355853378804984,,model_feature_importance,16
+XenonPy,XGBoost,chemical__xenonpy_variance__var:electron_negativity,Composition-weighted variance: electronegativity,0.01383841224014759,0.013838411514793432,,model_feature_importance,17
+XenonPy,XGBoost,chemical__xenonpy_average__ave:num_s_valence,Composition-weighted mean: number of s valence electrons,0.013573851436376572,0.013573850724889631,,model_feature_importance,18
+XenonPy,XGBoost,chemical__xenonpy_variance__var:bulk_modulus,Composition-weighted variance: bulk modulus,0.01138323824852705,0.011383237651863281,,model_feature_importance,19
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:hhi_r,Stoichiometric weighted sum: HHI of elemental reserves,0.009310887195169926,0.0093108867071305,,model_feature_importance,20
+XenonPy,XGBoost,chemical__xenonpy_variance__var:gs_mag_moment,Composition-weighted variance: ground-state DFT magnetic moment,0.009242594242095947,0.009242593757636166,,model_feature_importance,21
+XenonPy,XGBoost,chemical__xenonpy_variance__var:density,Composition-weighted variance: density at 295 K,0.008357596583664417,0.008357596145592668,,model_feature_importance,22
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:electron_negativity,Stoichiometric weighted sum: electronegativity,0.008049486204981804,0.008049485783059968,,model_feature_importance,23
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:atomic_radius_rahm,Stoichiometric weighted sum: atomic radius (Rahm),0.007637856528162956,0.0076378561278171,,model_feature_importance,24
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:covalent_radius_pyykko,Maximum constituent-element: single-bond covalent radius (Pyykkö),0.007634781301021576,0.00763478090083691,,model_feature_importance,25
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:num_valance,Stoichiometric weighted sum: number of valence electrons,0.007536289282143116,0.007536288887121008,,model_feature_importance,26
+XenonPy,XGBoost,chemical__xenonpy_variance__var:hhi_p,Composition-weighted variance: HHI of elemental production,0.007378836162388325,0.007378835775619278,,model_feature_importance,27
+XenonPy,XGBoost,chemical__xenonpy_variance__var:melting_point,Composition-weighted variance: melting temperature,0.006528947502374649,0.006528947160153364,,model_feature_importance,28
+XenonPy,XGBoost,chemical__xenonpy_average__ave:vdw_radius_uff,Composition-weighted mean: van der Waals radius (UFF),0.00647860998287797,0.0064786096432951756,,model_feature_importance,29
+XenonPy,XGBoost,chemical__xenonpy_average__ave:covalent_radius_pyykko,Composition-weighted mean: single-bond covalent radius (Pyykkö),0.006128033623099327,0.006128033301892342,,model_feature_importance,30
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:lattice_constant,Minimum constituent-element: lattice constant,0.006111596245318651,0.006111595924973247,,model_feature_importance,31
+XenonPy,XGBoost,chemical__xenonpy_variance__var:vdw_radius_uff,Composition-weighted variance: van der Waals radius (UFF),0.006105106323957443,0.006105106003952215,,model_feature_importance,32
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:first_ion_en,Stoichiometric weighted sum: first ionization energy,0.005932475905865431,0.005932475594908798,,model_feature_importance,33
+XenonPy,XGBoost,chemical__xenonpy_average__ave:gs_energy,Composition-weighted mean: ground-state DFT energy per atom,0.005868981592357159,0.005868981284728643,,model_feature_importance,34
+XenonPy,XGBoost,chemical__xenonpy_variance__var:evaporation_heat,Composition-weighted variance: enthalpy of evaporation,0.005702703259885311,0.00570270296097244,,model_feature_importance,35
+XenonPy,XGBoost,chemical__xenonpy_average__ave:hhi_r,Composition-weighted mean: HHI of elemental reserves,0.005462908651679754,0.005462908365335957,,model_feature_importance,36
+XenonPy,XGBoost,chemical__xenonpy_variance__var:molar_volume,Composition-weighted variance: molar volume,0.005450895056128502,0.005450894770414409,,model_feature_importance,37
+XenonPy,XGBoost,chemical__xenonpy_variance__var:gs_est_bcc_latcnt,Composition-weighted variance: estimated bcc lattice parameter,0.004740208387374878,0.0047402081389121345,,model_feature_importance,38
+XenonPy,XGBoost,chemical__xenonpy_variance__var:gs_energy,Composition-weighted variance: ground-state DFT energy per atom,0.004715543240308762,0.004715542993138867,,model_feature_importance,39
+XenonPy,XGBoost,chemical__xenonpy_average__ave:num_valance,Composition-weighted mean: number of valence electrons,0.004698673263192177,0.004698673016906538,,model_feature_importance,40
+XenonPy,XGBoost,chemical__xenonpy_average__ave:covalent_radius_pyykko_triple,Composition-weighted mean: triple-bond covalent radius (Pyykkö),0.004685095511376858,0.00468509526580291,,model_feature_importance,41
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:fusion_enthalpy,Stoichiometric weighted sum: enthalpy of fusion,0.004641024861484766,0.004641024618220826,,model_feature_importance,42
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:gs_mag_moment,Maximum constituent-element: ground-state DFT magnetic moment,0.004628179594874382,0.004628179352283739,,model_feature_importance,43
+XenonPy,XGBoost,chemical__xenonpy_variance__var:vdw_radius_alvarez,Composition-weighted variance: van der Waals radius (Alvarez),0.004468750674277544,0.004468750440043527,,model_feature_importance,44
+XenonPy,XGBoost,chemical__xenonpy_average__ave:heat_capacity_mass,Composition-weighted mean: mass-specific heat capacity,0.004322346765547991,0.004322346538987881,,model_feature_importance,45
+XenonPy,XGBoost,chemical__xenonpy_average__ave:electron_negativity,Composition-weighted mean: electronegativity,0.00428205169737339,0.004282051472925386,,model_feature_importance,46
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:heat_capacity_molar,Minimum constituent-element: molar heat capacity,0.0042702192440629005,0.004270219020235106,,model_feature_importance,47
+XenonPy,XGBoost,chemical__xenonpy_average__ave:fusion_enthalpy,Composition-weighted mean: enthalpy of fusion,0.00420994171872735,0.004209941498059063,,model_feature_importance,48
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:c6_gb,Maximum constituent-element: C₆ dispersion coefficient (GB),0.004182734061032534,0.004182733841790362,,model_feature_importance,49
+XenonPy,XGBoost,chemical__xenonpy_variance__var:sound_velocity,Composition-weighted variance: speed of sound,0.00410620728507638,0.004106207069845436,,model_feature_importance,50
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:en_allen,Stoichiometric weighted sum: electronegativity (Allen),0.0040542492642998695,0.004054249051792357,,model_feature_importance,51
+XenonPy,XGBoost,chemical__xenonpy_variance__var:thermal_conductivity,Composition-weighted variance: thermal conductivity at 25 °C,0.004044385626912117,0.004044385414921616,,model_feature_importance,52
+XenonPy,XGBoost,chemical__xenonpy_variance__var:hhi_r,Composition-weighted variance: HHI of elemental reserves,0.0040158461779356,0.004015845967441024,,model_feature_importance,53
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:en_ghosh,Stoichiometric weighted sum: electronegativity (Ghosh),0.003999147564172745,0.003999147354553443,,model_feature_importance,54
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:heat_capacity_mass,Stoichiometric weighted sum: mass-specific heat capacity,0.003920344170182943,0.003920343964694199,,model_feature_importance,55
+XenonPy,XGBoost,chemical__xenonpy_variance__var:heat_of_formation,Composition-weighted variance: enthalpy of formation,0.0039033424109220505,0.0039033422063244707,,model_feature_importance,56
+XenonPy,XGBoost,chemical__xenonpy_variance__var:en_ghosh,Composition-weighted variance: electronegativity (Ghosh),0.0038884570822119713,0.0038884568783946207,,model_feature_importance,57
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:gs_energy,Maximum constituent-element: ground-state DFT energy per atom,0.0038061817176640034,0.003806181518159198,,model_feature_importance,58
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:covalent_radius_pyykko_triple,Stoichiometric weighted sum: triple-bond covalent radius (Pyykkö),0.003637980204075575,0.0036379800133872196,,model_feature_importance,59
+XenonPy,XGBoost,chemical__xenonpy_average__ave:atomic_weight,Composition-weighted mean: atomic weight,0.0035827159881591797,0.0035827158003675533,,model_feature_importance,60
+XenonPy,XGBoost,chemical__xenonpy_variance__var:num_unfilled,Composition-weighted variance: number of unfilled valence states,0.0035782218910753727,0.0035782217035193087,,model_feature_importance,61
+XenonPy,XGBoost,chemical__xenonpy_variance__var:covalent_radius_pyykko,Composition-weighted variance: single-bond covalent radius (Pyykkö),0.0034336692187935114,0.0034336690388143197,,model_feature_importance,62
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:vdw_radius,Stoichiometric weighted sum: van der Waals radius,0.0034115721937268972,0.003411572014905943,,model_feature_importance,63
+XenonPy,XGBoost,chemical__xenonpy_variance__var:covalent_radius_pyykko_double,Composition-weighted variance: double-bond covalent radius (Pyykkö),0.003303768578916788,0.003303768405746468,,model_feature_importance,64
+XenonPy,XGBoost,chemical__xenonpy_variance__var:lattice_constant,Composition-weighted variance: lattice constant,0.0032642215956002474,0.0032642214245028217,,model_feature_importance,65
+XenonPy,XGBoost,chemical__xenonpy_average__ave:thermal_conductivity,Composition-weighted mean: thermal conductivity at 25 °C,0.0032491821330040693,0.003249181962694952,,model_feature_importance,66
+XenonPy,XGBoost,chemical__xenonpy_variance__var:en_allen,Composition-weighted variance: electronegativity (Allen),0.0032227749470621347,0.0032227747781371765,,model_feature_importance,67
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:thermal_conductivity,Stoichiometric weighted sum: thermal conductivity at 25 °C,0.003212547628208995,0.0032125474598201117,,model_feature_importance,68
+XenonPy,XGBoost,chemical__xenonpy_variance__var:covalent_radius_pyykko_triple,Composition-weighted variance: triple-bond covalent radius (Pyykkö),0.003000622382387519,0.0030006222251069085,,model_feature_importance,69
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:Polarizability,Maximum constituent-element: polarizability,0.0029779246542602777,0.0029779244981693914,,model_feature_importance,70
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:num_f_valence,Stoichiometric weighted sum: number of f valence electrons,0.0029734307900071144,0.0029734306341517784,,model_feature_importance,71
+XenonPy,XGBoost,chemical__xenonpy_average__ave:first_ion_en,Composition-weighted mean: first ionization energy,0.0028777322731912136,0.0028777321223520105,,model_feature_importance,72
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:covalent_radius_pyykko_double,Stoichiometric weighted sum: double-bond covalent radius (Pyykkö),0.0027530391234904528,0.002753038979187165,,model_feature_importance,73
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:hhi_p,Stoichiometric weighted sum: HHI of elemental production,0.002747306600213051,0.0027473064562102394,,model_feature_importance,74
+XenonPy,XGBoost,chemical__xenonpy_average__ave:vdw_radius_alvarez,Composition-weighted mean: van der Waals radius (Alvarez),0.002746695652604103,0.002746695508633315,,model_feature_importance,75
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:num_s_valence,Stoichiometric weighted sum: number of s valence electrons,0.0026572071947157383,0.0026572070554355767,,model_feature_importance,76
+XenonPy,XGBoost,chemical__xenonpy_average__ave:atomic_radius_rahm,Composition-weighted mean: atomic radius (Rahm),0.0026424694806337357,0.0026424693421260663,,model_feature_importance,77
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:gs_energy,Stoichiometric weighted sum: ground-state DFT energy per atom,0.0026375092566013336,0.002637509118353659,,model_feature_importance,78
+XenonPy,XGBoost,chemical__xenonpy_average__ave:vdw_radius_mm3,Composition-weighted mean: van der Waals radius (MM3),0.0026354568544775248,0.002635456716337429,,model_feature_importance,79
+XenonPy,XGBoost,chemical__xenonpy_variance__var:vdw_radius_mm3,Composition-weighted variance: van der Waals radius (MM3),0.0025713781360536814,0.0025713780012723356,,model_feature_importance,80
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:melting_point,Maximum constituent-element: melting temperature,0.0024996346328407526,0.002499634501819914,,model_feature_importance,81
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:vdw_radius_uff,Stoichiometric weighted sum: van der Waals radius (UFF),0.002319470513612032,0.002319470392034675,,model_feature_importance,82
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:density,Stoichiometric weighted sum: density at 295 K,0.0023119477555155754,0.0023119476343325313,,model_feature_importance,83
+XenonPy,XGBoost,chemical__xenonpy_average__ave:c6_gb,Composition-weighted mean: C₆ dispersion coefficient (GB),0.0022743092849850655,0.0022743091657748795,,model_feature_importance,84
+XenonPy,XGBoost,chemical__xenonpy_variance__var:heat_capacity_molar,Composition-weighted variance: molar heat capacity,0.0021779974922537804,0.0021779973780918726,,model_feature_importance,85
+XenonPy,XGBoost,chemical__xenonpy_variance__var:dipole_polarizability,Composition-weighted variance: dipole polarizability,0.002099479315802455,0.0020994792057561556,,model_feature_importance,86
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:en_pauling,Stoichiometric weighted sum: electronegativity (Pauling),0.0019792779348790646,0.0019792778311332406,,model_feature_importance,87
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:num_f_unfilled,Maximum constituent-element: number of unfilled f states,0.001974191050976515,0.0019741909474973248,,model_feature_importance,88
+XenonPy,XGBoost,chemical__xenonpy_average__ave:num_f_valence,Composition-weighted mean: number of f valence electrons,0.0019680464174598455,0.0019680463143027325,,model_feature_importance,89
+XenonPy,XGBoost,chemical__xenonpy_average__ave:en_pauling,Composition-weighted mean: electronegativity (Pauling),0.001904765609651804,0.0019047655098116175,,model_feature_importance,90
+XenonPy,XGBoost,chemical__xenonpy_average__ave:gs_est_bcc_latcnt,Composition-weighted mean: estimated bcc lattice parameter,0.0018876921385526657,0.0018876920396074023,,model_feature_importance,91
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:molar_volume,Stoichiometric weighted sum: molar volume,0.001834255293942988,0.00183425519779867,,model_feature_importance,92
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:melting_point,Stoichiometric weighted sum: melting temperature,0.001832958310842514,0.0018329582147661788,,model_feature_importance,93
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:num_f_valence,Maximum constituent-element: number of f valence electrons,0.0017769598634913564,0.0017769597703502355,,model_feature_importance,94
+XenonPy,XGBoost,chemical__xenonpy_average__ave:heat_capacity_molar,Composition-weighted mean: molar heat capacity,0.0017616604454815388,0.0017616603531423521,,model_feature_importance,95
+XenonPy,XGBoost,chemical__xenonpy_average__ave:atomic_volume,Composition-weighted mean: atomic volume,0.0017386198742315173,0.0017386197831000252,,model_feature_importance,96
+XenonPy,XGBoost,chemical__xenonpy_average__ave:electron_affinity,Composition-weighted mean: electron affinity,0.0017288021044805646,0.0017288020138636806,,model_feature_importance,97
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:vdw_radius_uff,Maximum constituent-element: van der Waals radius (UFF),0.0017012158641591668,0.0017012157749882431,,model_feature_importance,98
+XenonPy,XGBoost,chemical__xenonpy_variance__var:first_ion_en,Composition-weighted variance: first ionization energy,0.0016953812446445227,0.0016953811557794264,,model_feature_importance,99
+XenonPy,XGBoost,chemical__xenonpy_variance__var:gs_volume_per,Composition-weighted variance: ground-state DFT volume per atom,0.0016929787816479802,0.0016929786929088114,,model_feature_importance,100
+XenonPy,XGBoost,chemical__xenonpy_average__ave:specific_heat,Composition-weighted mean: specific heat at 20 °C,0.0016834731213748455,0.0016834730331339253,,model_feature_importance,101
+XenonPy,XGBoost,chemical__xenonpy_variance__var:num_f_valence,Composition-weighted variance: number of f valence electrons,0.0015971481334418058,0.0015971480497256958,,model_feature_importance,102
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:evaporation_heat,Stoichiometric weighted sum: enthalpy of evaporation,0.0015606099041178823,0.0015606098223169599,,model_feature_importance,103
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:boiling_point,Stoichiometric weighted sum: boiling temperature,0.0015116676222532988,0.001511667543017735,,model_feature_importance,104
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:evaporation_heat,Maximum constituent-element: enthalpy of evaporation,0.0014959005638957024,0.0014959004854865846,,model_feature_importance,105
+XenonPy,XGBoost,chemical__xenonpy_variance__var:boiling_point,Composition-weighted variance: boiling temperature,0.0014934407081454992,0.0014934406298653172,,model_feature_importance,106
+XenonPy,XGBoost,required_physical__crystallite_size_nm,"Crystallite size, Dcryst (nm)",0.001475511584430933,0.0014755115070905237,,model_feature_importance,107
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:thermal_conductivity,Maximum constituent-element: thermal conductivity at 25 °C,0.0014412252930924296,0.0014412252175491705,,model_feature_importance,108
+XenonPy,XGBoost,chemical__xenonpy_average__ave:en_ghosh,Composition-weighted mean: electronegativity (Ghosh),0.0014234986156225204,0.0014234985410084228,,model_feature_importance,109
+XenonPy,XGBoost,required_physical__missingindicator_process_T_final_C,T_ann missing (indicator),0.0014229497173801064,0.0014229496427947798,,model_feature_importance,110
+XenonPy,XGBoost,chemical__xenonpy_average__ave:dipole_polarizability,Composition-weighted mean: dipole polarizability,0.0014023283729329705,0.0014023282994285323,,model_feature_importance,111
+XenonPy,XGBoost,chemical__xenonpy_average__ave:molar_volume,Composition-weighted mean: molar volume,0.0013949988642707467,0.0013949987911504918,,model_feature_importance,112
+XenonPy,XGBoost,chemical__xenonpy_average__ave:heat_of_formation,Composition-weighted mean: enthalpy of formation,0.001374059822410345,0.0013740597503876311,,model_feature_importance,113
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:heat_capacity_molar,Stoichiometric weighted sum: molar heat capacity,0.0013738925335928798,0.0013738924615789344,,model_feature_importance,114
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:atomic_number,Stoichiometric weighted sum: atomic number,0.0013728541089221835,0.0013728540369626681,,model_feature_importance,115
+XenonPy,XGBoost,chemical__process_route_solid_state,Synthesis route: solid-state,0.0013644774444401264,0.0013644773729196823,,model_feature_importance,116
+XenonPy,XGBoost,chemical__xenonpy_variance__var:num_f_unfilled,Composition-weighted variance: number of unfilled f states,0.001345260301604867,0.0013452602310917085,,model_feature_importance,117
+XenonPy,XGBoost,chemical__xenonpy_average__ave:num_unfilled,Composition-weighted mean: number of unfilled valence states,0.0013188919983804226,0.0013188919292493851,,model_feature_importance,118
+XenonPy,XGBoost,chemical__xenonpy_average__ave:covalent_radius_pyykko_double,Composition-weighted mean: double-bond covalent radius (Pyykkö),0.0012898900313302875,0.0012898899637194168,,model_feature_importance,119
+XenonPy,XGBoost,chemical__xenonpy_variance__var:electron_affinity,Composition-weighted variance: electron affinity,0.0012566422810778022,0.0012566422152096455,,model_feature_importance,120
+XenonPy,XGBoost,chemical__xenonpy_average__ave:hhi_p,Composition-weighted mean: HHI of elemental production,0.0012447397457435727,0.0012447396804992994,,model_feature_importance,121
+XenonPy,XGBoost,chemical__xenonpy_average__ave:mendeleev_number,Composition-weighted mean: Mendeleev number,0.0012174053117632866,0.0012174052479517747,,model_feature_importance,122
+XenonPy,XGBoost,required_physical__process_T_final_C,"Final annealing temperature, T_ann (°C)",0.001208256813697517,0.0012082567503655327,,model_feature_importance,123
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:hhi_r,Maximum constituent-element: HHI of elemental reserves,0.001200593775138259,0.0012005937122079404,,model_feature_importance,124
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:heat_of_formation,Stoichiometric weighted sum: enthalpy of formation,0.0011971398489549756,0.0011971397862056983,,model_feature_importance,125
+XenonPy,XGBoost,chemical__xenonpy_variance__var:num_valance,Composition-weighted variance: number of valence electrons,0.0011931904591619968,0.0011931903966197306,,model_feature_importance,126
+XenonPy,XGBoost,chemical__xenonpy_variance__var:Polarizability,Composition-weighted variance: polarizability,0.0011841552332043648,0.0011841551711356888,,model_feature_importance,127
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:atomic_number,Maximum constituent-element: atomic number,0.0011519206454977393,0.0011519205851186715,,model_feature_importance,128
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:heat_of_formation,Minimum constituent-element: enthalpy of formation,0.001138755353167653,0.0011387552934786572,,model_feature_importance,129
+XenonPy,XGBoost,chemical__xenonpy_average__ave:melting_point,Composition-weighted mean: melting temperature,0.001118476502597332,0.0011184764439712723,,model_feature_importance,130
+XenonPy,XGBoost,chemical__xenonpy_average__ave:boiling_point,Composition-weighted mean: boiling temperature,0.0011136882239952683,0.001113688165620191,,model_feature_importance,131
+XenonPy,XGBoost,chemical__process_route_sol_gel,Synthesis route: sol-gel,0.0010961734224110842,0.0010961733649540626,,model_feature_importance,132
+XenonPy,XGBoost,chemical__xenonpy_average__ave:covalent_radius_cordero,Composition-weighted mean: covalent radius (Cordero),0.0010697206016629934,0.0010697205455925227,,model_feature_importance,133
+XenonPy,XGBoost,chemical__xenonpy_variance__var:covalent_radius_cordero,Composition-weighted variance: covalent radius (Cordero),0.0010416427394375205,0.001041642684838779,,model_feature_importance,134
+XenonPy,XGBoost,chemical__xenonpy_variance__var:atomic_number,Composition-weighted variance: atomic number,0.0010267399484291673,0.0010267398946115704,,model_feature_importance,135
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:bulk_modulus,Minimum constituent-element: bulk modulus,0.0010073392186313868,0.0010073391658306985,,model_feature_importance,136
+XenonPy,XGBoost,chemical__xenonpy_average__ave:en_allen,Composition-weighted mean: electronegativity (Allen),0.0009801012929528952,0.0009801012415799099,,model_feature_importance,137
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:atomic_weight,Stoichiometric weighted sum: atomic weight,0.0009229035931639373,0.0009229035447890264,,model_feature_importance,138
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:num_d_unfilled,Stoichiometric weighted sum: number of unfilled d states,0.0009056681883521378,0.0009056681408806378,,model_feature_importance,139
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:mendeleev_number,Stoichiometric weighted sum: Mendeleev number,0.0008909079479053617,0.0008909079012075343,,model_feature_importance,140
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:vdw_radius_alvarez,Stoichiometric weighted sum: van der Waals radius (Alvarez),0.0008887277799658477,0.000888727733382296,,model_feature_importance,141
+XenonPy,XGBoost,chemical__xenonpy_average__ave:atomic_number,Composition-weighted mean: atomic number,0.0008816603804007173,0.0008816603341876103,,model_feature_importance,142
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:period,Stoichiometric weighted sum: period number,0.0008755980525165796,0.0008755980066212357,,model_feature_importance,143
+XenonPy,XGBoost,chemical__xenonpy_average__ave:Polarizability,Composition-weighted mean: polarizability,0.0008649287046864629,0.0008649286593503634,,model_feature_importance,144
+XenonPy,XGBoost,chemical__xenonpy_average__ave:density,Composition-weighted mean: density at 295 K,0.0008367927512153983,0.0008367927073540729,,model_feature_importance,145
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:electron_affinity,Stoichiometric weighted sum: electron affinity,0.0008054312784224749,0.0008054312362049923,,model_feature_importance,146
+XenonPy,XGBoost,chemical__xenonpy_average__ave:atomic_radius,Composition-weighted mean: atomic radius,0.0007719318964518607,0.0007719318559902816,,model_feature_importance,147
+XenonPy,XGBoost,chemical__xenonpy_average__ave:evaporation_heat,Composition-weighted mean: enthalpy of evaporation,0.000737655209377408,0.0007376551707124756,,model_feature_importance,148
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:num_f_unfilled,Stoichiometric weighted sum: number of unfilled f states,0.0007243334548547864,0.000724333416888127,,model_feature_importance,149
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:num_valance,Maximum constituent-element: number of valence electrons,0.0007128697470761836,0.0007128697097104058,,model_feature_importance,150
+XenonPy,XGBoost,chemical__xenonpy_variance__var:icsd_volume,Composition-weighted variance: atomic volume (ICSD),0.0007074093446135521,0.0007074093075339868,,model_feature_importance,151
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:lattice_constant,Stoichiometric weighted sum: lattice constant,0.0007054160814732313,0.0007054160444981449,,model_feature_importance,152
+XenonPy,XGBoost,chemical__xenonpy_variance__var:specific_heat,Composition-weighted variance: specific heat at 20 °C,0.0007011338020674884,0.0007011337653168619,,model_feature_importance,153
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:dipole_polarizability,Stoichiometric weighted sum: dipole polarizability,0.0006742755649611354,0.0006742755296183101,,model_feature_importance,154
+XenonPy,XGBoost,chemical__xenonpy_variance__var:period,Composition-weighted variance: period number,0.0006733516347594559,0.0006733515994650594,,model_feature_importance,155
+XenonPy,XGBoost,chemical__xenonpy_variance__var:atomic_radius_rahm,Composition-weighted variance: atomic radius (Rahm),0.0006482182070612907,0.0006482181730842879,,model_feature_importance,156
+XenonPy,XGBoost,chemical__xenonpy_variance__var:c6_gb,Composition-weighted variance: C₆ dispersion coefficient (GB),0.0006356859230436385,0.0006356858897235277,,model_feature_importance,157
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:num_unfilled,Stoichiometric weighted sum: number of unfilled valence states,0.0006350476178340614,0.000635047584547408,,model_feature_importance,158
+XenonPy,XGBoost,chemical__xenonpy_variance__var:atomic_weight,Composition-weighted variance: atomic weight,0.0006043243338353932,0.0006043243021591314,,model_feature_importance,159
+XenonPy,XGBoost,chemical__xenonpy_variance__var:num_d_unfilled,Composition-weighted variance: number of unfilled d states,0.0006016685510985553,0.000601668519561499,,model_feature_importance,160
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:atomic_radius,Minimum constituent-element: atomic radius,0.0005803800304420292,0.000580380000020832,,model_feature_importance,161
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:covalent_radius_pyykko,Stoichiometric weighted sum: single-bond covalent radius (Pyykkö),0.0005746603710576892,0.0005746603409362936,,model_feature_importance,162
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:covalent_radius_cordero,Stoichiometric weighted sum: covalent radius (Cordero),0.0005740755586884916,0.0005740755285977494,,model_feature_importance,163
+XenonPy,XGBoost,chemical__xenonpy_variance__var:atomic_volume,Composition-weighted variance: atomic volume,0.000569391530007124,0.0005693915001618999,,model_feature_importance,164
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:vdw_radius_mm3,Stoichiometric weighted sum: van der Waals radius (MM3),0.0005692194099538028,0.0005692193801176005,,model_feature_importance,165
+XenonPy,XGBoost,chemical__xenonpy_variance__var:heat_capacity_mass,Composition-weighted variance: mass-specific heat capacity,0.0005558353732340038,0.0005558353440993392,,model_feature_importance,166
+XenonPy,XGBoost,chemical__xenonpy_average__ave:vdw_radius,Composition-weighted mean: van der Waals radius,0.0005272285779938102,0.0005272285503585992,,model_feature_importance,167
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:boiling_point,Maximum constituent-element: boiling temperature,0.0005030090687796474,0.0005030090424139261,,model_feature_importance,168
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:atomic_weight,Maximum constituent-element: atomic weight,0.00048722614883445203,0.0004872261232960082,,model_feature_importance,169
+XenonPy,XGBoost,chemical__xenonpy_variance__var:gs_est_fcc_latcnt,Composition-weighted variance: estimated fcc lattice parameter,0.00047247455222532153,0.0004724745274600973,,model_feature_importance,170
+XenonPy,XGBoost,chemical__process_route_unknown,Synthesis route: not stated,0.0004541456582956016,0.00045414563449110466,,model_feature_importance,171
+XenonPy,XGBoost,chemical__xenonpy_average__ave:covalent_radius_slater,Composition-weighted mean: covalent radius (Slater),0.00045383788528852165,0.0004538378615001569,,model_feature_importance,172
+XenonPy,XGBoost,chemical__xenonpy_average__ave:gs_est_fcc_latcnt,Composition-weighted mean: estimated fcc lattice parameter,0.000436269270721823,0.0004362692478543347,,model_feature_importance,173
+XenonPy,XGBoost,chemical__xenonpy_average__ave:gs_volume_per,Composition-weighted mean: ground-state DFT volume per atom,0.0004241491842549294,0.0004241491620227275,,model_feature_importance,174
+XenonPy,XGBoost,chemical__xenonpy_variance__var:num_s_valence,Composition-weighted variance: number of s valence electrons,0.0,0.0,,model_feature_importance,175
+XenonPy,XGBoost,chemical__xenonpy_variance__var:num_p_unfilled,Composition-weighted variance: number of unfilled p states,0.0,0.0,,model_feature_importance,176
+XenonPy,XGBoost,chemical__xenonpy_variance__var:num_d_valence,Composition-weighted variance: number of d valence electrons,0.0,0.0,,model_feature_importance,177
+XenonPy,XGBoost,chemical__xenonpy_variance__var:atomic_radius,Composition-weighted variance: atomic radius,0.0,0.0,,model_feature_importance,178
+XenonPy,XGBoost,chemical__xenonpy_variance__var:vdw_radius,Composition-weighted variance: van der Waals radius,0.0,0.0,,model_feature_importance,179
+XenonPy,XGBoost,chemical__xenonpy_variance__var:mendeleev_number,Composition-weighted variance: Mendeleev number,0.0,0.0,,model_feature_importance,180
+XenonPy,XGBoost,chemical__xenonpy_variance__var:num_p_valence,Composition-weighted variance: number of p valence electrons,0.0,0.0,,model_feature_importance,181
+XenonPy,XGBoost,chemical__xenonpy_variance__var:gs_bandgap,Composition-weighted variance: ground-state DFT band gap,0.0,0.0,,model_feature_importance,182
+XenonPy,XGBoost,chemical__process_route_combustion,Synthesis route: combustion,0.0,0.0,,model_feature_importance,183
+XenonPy,XGBoost,chemical__xenonpy_variance__var:covalent_radius_slater,Composition-weighted variance: covalent radius (Slater),0.0,0.0,,model_feature_importance,184
+XenonPy,XGBoost,chemical__xenonpy_variance__var:num_s_unfilled,Composition-weighted variance: number of unfilled s states,0.0,0.0,,model_feature_importance,185
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:molar_volume,Minimum constituent-element: molar volume,0.0,0.0,,model_feature_importance,186
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:specific_heat,Stoichiometric weighted sum: specific heat at 20 °C,0.0,0.0,,model_feature_importance,187
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:lattice_constant,Maximum constituent-element: lattice constant,0.0,0.0,,model_feature_importance,188
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:gs_est_fcc_latcnt,Maximum constituent-element: estimated fcc lattice parameter,0.0,0.0,,model_feature_importance,189
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:gs_volume_per,Maximum constituent-element: ground-state DFT volume per atom,0.0,0.0,,model_feature_importance,190
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:heat_capacity_mass,Maximum constituent-element: mass-specific heat capacity,0.0,0.0,,model_feature_importance,191
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:heat_capacity_molar,Maximum constituent-element: molar heat capacity,0.0,0.0,,model_feature_importance,192
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:heat_of_formation,Maximum constituent-element: enthalpy of formation,0.0,0.0,,model_feature_importance,193
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:icsd_volume,Maximum constituent-element: atomic volume (ICSD),0.0,0.0,,model_feature_importance,194
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:molar_volume,Maximum constituent-element: molar volume,0.0,0.0,,model_feature_importance,195
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:num_s_unfilled,Stoichiometric weighted sum: number of unfilled s states,0.0,0.0,,model_feature_importance,196
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:num_d_unfilled,Maximum constituent-element: number of unfilled d states,0.0,0.0,,model_feature_importance,197
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:num_d_valence,Maximum constituent-element: number of d valence electrons,0.0,0.0,,model_feature_importance,198
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:num_p_unfilled,Maximum constituent-element: number of unfilled p states,0.0,0.0,,model_feature_importance,199
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:num_s_unfilled,Maximum constituent-element: number of unfilled s states,0.0,0.0,,model_feature_importance,200
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:num_unfilled,Maximum constituent-element: number of unfilled valence states,0.0,0.0,,model_feature_importance,201
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:sound_velocity,Maximum constituent-element: speed of sound,0.0,0.0,,model_feature_importance,202
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:gs_est_bcc_latcnt,Maximum constituent-element: estimated bcc lattice parameter,0.0,0.0,,model_feature_importance,203
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:gs_bandgap,Maximum constituent-element: ground-state DFT band gap,0.0,0.0,,model_feature_importance,204
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:electron_affinity,Maximum constituent-element: electron affinity,0.0,0.0,,model_feature_importance,205
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:dipole_polarizability,Maximum constituent-element: dipole polarizability,0.0,0.0,,model_feature_importance,206
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:density,Maximum constituent-element: density at 295 K,0.0,0.0,,model_feature_importance,207
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:covalent_radius_slater,Maximum constituent-element: covalent radius (Slater),0.0,0.0,,model_feature_importance,208
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:covalent_radius_pyykko_double,Maximum constituent-element: double-bond covalent radius (Pyykkö),0.0,0.0,,model_feature_importance,209
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:covalent_radius_cordero,Maximum constituent-element: covalent radius (Cordero),0.0,0.0,,model_feature_importance,210
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:bulk_modulus,Maximum constituent-element: bulk modulus,0.0,0.0,,model_feature_importance,211
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:atomic_volume,Maximum constituent-element: atomic volume,0.0,0.0,,model_feature_importance,212
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:atomic_radius_rahm,Maximum constituent-element: atomic radius (Rahm),0.0,0.0,,model_feature_importance,213
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:atomic_radius,Maximum constituent-element: atomic radius,0.0,0.0,,model_feature_importance,214
+XenonPy,XGBoost,chemical__xenonpy_average__ave:period,Composition-weighted mean: period number,0.0,0.0,,model_feature_importance,215
+XenonPy,XGBoost,chemical__xenonpy_average__ave:num_p_valence,Composition-weighted mean: number of p valence electrons,0.0,0.0,,model_feature_importance,216
+XenonPy,XGBoost,chemical__xenonpy_average__ave:num_p_unfilled,Composition-weighted mean: number of unfilled p states,0.0,0.0,,model_feature_importance,217
+XenonPy,XGBoost,chemical__xenonpy_average__ave:icsd_volume,Composition-weighted mean: atomic volume (ICSD),0.0,0.0,,model_feature_importance,218
+XenonPy,XGBoost,chemical__xenonpy_average__ave:gs_bandgap,Composition-weighted mean: ground-state DFT band gap,0.0,0.0,,model_feature_importance,219
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:specific_heat,Maximum constituent-element: specific heat at 20 °C,0.0,0.0,,model_feature_importance,220
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:vdw_radius,Maximum constituent-element: van der Waals radius,0.0,0.0,,model_feature_importance,221
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:vdw_radius_alvarez,Maximum constituent-element: van der Waals radius (Alvarez),0.0,0.0,,model_feature_importance,222
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:num_valance,Minimum constituent-element: number of valence electrons,0.0,0.0,,model_feature_importance,223
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:num_p_valence,Stoichiometric weighted sum: number of p valence electrons,0.0,0.0,,model_feature_importance,224
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:num_p_unfilled,Stoichiometric weighted sum: number of unfilled p states,0.0,0.0,,model_feature_importance,225
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:icsd_volume,Stoichiometric weighted sum: atomic volume (ICSD),0.0,0.0,,model_feature_importance,226
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:gs_volume_per,Stoichiometric weighted sum: ground-state DFT volume per atom,0.0,0.0,,model_feature_importance,227
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:gs_est_fcc_latcnt,Stoichiometric weighted sum: estimated fcc lattice parameter,0.0,0.0,,model_feature_importance,228
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:gs_est_bcc_latcnt,Stoichiometric weighted sum: estimated bcc lattice parameter,0.0,0.0,,model_feature_importance,229
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:gs_bandgap,Stoichiometric weighted sum: ground-state DFT band gap,0.0,0.0,,model_feature_importance,230
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:covalent_radius_slater,Stoichiometric weighted sum: covalent radius (Slater),0.0,0.0,,model_feature_importance,231
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:c6_gb,Stoichiometric weighted sum: C₆ dispersion coefficient (GB),0.0,0.0,,model_feature_importance,232
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:atomic_volume,Stoichiometric weighted sum: atomic volume,0.0,0.0,,model_feature_importance,233
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:atomic_radius,Stoichiometric weighted sum: atomic radius,0.0,0.0,,model_feature_importance,234
+XenonPy,XGBoost,chemical__xenonpy_sum__sum:Polarizability,Stoichiometric weighted sum: polarizability,0.0,0.0,,model_feature_importance,235
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:vdw_radius_uff,Minimum constituent-element: van der Waals radius (UFF),0.0,0.0,,model_feature_importance,236
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:specific_heat,Minimum constituent-element: specific heat at 20 °C,0.0,0.0,,model_feature_importance,237
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:num_unfilled,Minimum constituent-element: number of unfilled valence states,0.0,0.0,,model_feature_importance,238
+XenonPy,XGBoost,chemical__xenonpy_maximum__max:vdw_radius_mm3,Maximum constituent-element: van der Waals radius (MM3),0.0,0.0,,model_feature_importance,239
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:num_s_valence,Minimum constituent-element: number of s valence electrons,0.0,0.0,,model_feature_importance,240
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:mendeleev_number,Minimum constituent-element: Mendeleev number,0.0,0.0,,model_feature_importance,241
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:icsd_volume,Minimum constituent-element: atomic volume (ICSD),0.0,0.0,,model_feature_importance,242
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:heat_capacity_mass,Minimum constituent-element: mass-specific heat capacity,0.0,0.0,,model_feature_importance,243
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:gs_energy,Minimum constituent-element: ground-state DFT energy per atom,0.0,0.0,,model_feature_importance,244
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:first_ion_en,Minimum constituent-element: first ionization energy,0.0,0.0,,model_feature_importance,245
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:evaporation_heat,Minimum constituent-element: enthalpy of evaporation,0.0,0.0,,model_feature_importance,246
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:en_pauling,Minimum constituent-element: electronegativity (Pauling),0.0,0.0,,model_feature_importance,247
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:en_ghosh,Minimum constituent-element: electronegativity (Ghosh),0.0,0.0,,model_feature_importance,248
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:en_allen,Minimum constituent-element: electronegativity (Allen),0.0,0.0,,model_feature_importance,249
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:electron_negativity,Minimum constituent-element: electronegativity,0.0,0.0,,model_feature_importance,250
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:electron_affinity,Minimum constituent-element: electron affinity,0.0,0.0,,model_feature_importance,251
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:density,Minimum constituent-element: density at 295 K,0.0,0.0,,model_feature_importance,252
+XenonPy,XGBoost,chemical__xenonpy_minimum__min:atomic_volume,Minimum constituent-element: atomic volume,0.0,0.0,,model_feature_importance,253
+XenonPy,XGBoost,chemical__process_route_other_route,Synthesis route: other,0.0,0.0,,model_feature_importance,254
+Combined,XGBoost,chemical__xenonpy_maximum__max:covalent_radius_pyykko_triple,Maximum constituent-element: triple-bond covalent radius (Pyykkö),0.13824693858623505,0.13824693338785327,,model_feature_importance,1
+Combined,XGBoost,chemical__xenonpy_average__ave:num_d_unfilled,Composition-weighted mean: number of unfilled d states,0.07900925725698471,0.07900925428606696,,model_feature_importance,2
+Combined,XGBoost,chemical__comp_Sr,Stoichiometric coefficient of Sr (O = 3),0.07270687073469162,0.07270686800075714,,model_feature_importance,3
+Combined,XGBoost,chemical__xenonpy_sum__sum:num_d_valence,Stoichiometric weighted sum: number of d valence electrons,0.04137417674064636,0.041374175184888465,,model_feature_importance,4
+Combined,XGBoost,chemical__xenonpy_sum__sum:bulk_modulus,Stoichiometric weighted sum: bulk modulus,0.03905916586518288,0.03905916439647436,,model_feature_importance,5
+Combined,XGBoost,chemical__xenonpy_variance__var:bulk_modulus,Composition-weighted variance: bulk modulus,0.03245546668767929,0.03245546546728404,,model_feature_importance,6
+Combined,XGBoost,chemical__xenonpy_average__ave:num_f_unfilled,Composition-weighted mean: number of unfilled f states,0.0323391892015934,0.032339187985570436,,model_feature_importance,7
+Combined,XGBoost,chemical__xenonpy_variance__var:covalent_radius_slater,Composition-weighted variance: covalent radius (Slater),0.031838901340961456,0.03183890014375039,,model_feature_importance,8
+Combined,XGBoost,chemical__xenonpy_sum__sum:gs_mag_moment,Stoichiometric weighted sum: ground-state DFT magnetic moment,0.027656227350234985,0.027656226310301443,,model_feature_importance,9
+Combined,XGBoost,chemical__xenonpy_sum__sum:num_d_unfilled,Stoichiometric weighted sum: number of unfilled d states,0.02596592716872692,0.025965926192352298,,model_feature_importance,10
+Combined,XGBoost,chemical__xenonpy_average__ave:fusion_enthalpy,Composition-weighted mean: enthalpy of fusion,0.022233862429857254,0.022233861593816278,,model_feature_importance,11
+Combined,XGBoost,chemical__xenonpy_variance__var:evaporation_heat,Composition-weighted variance: enthalpy of evaporation,0.018854031339287758,0.01885403063033569,,model_feature_importance,12
+Combined,XGBoost,chemical__xenonpy_average__ave:sound_velocity,Composition-weighted mean: speed of sound,0.01630091294646263,0.016300912333513298,,model_feature_importance,13
+Combined,XGBoost,chemical__xenonpy_sum__sum:num_valance,Stoichiometric weighted sum: number of valence electrons,0.01519634947180748,0.015196348900392105,,model_feature_importance,14
+Combined,XGBoost,chemical__xenonpy_average__ave:bulk_modulus,Composition-weighted mean: bulk modulus,0.014626136049628258,0.014626135499654132,,model_feature_importance,15
+Combined,XGBoost,chemical__xenonpy_sum__sum:num_f_unfilled,Stoichiometric weighted sum: number of unfilled f states,0.014347285963594913,0.01434728542410615,,model_feature_importance,16
+Combined,XGBoost,chemical__xenonpy_variance__var:molar_volume,Composition-weighted variance: molar volume,0.013802524656057358,0.01380252413705279,,model_feature_importance,17
+Combined,XGBoost,chemical__xenonpy_variance__var:num_f_unfilled,Composition-weighted variance: number of unfilled f states,0.013703083619475365,0.013703083104209993,,model_feature_importance,18
+Combined,XGBoost,chemical__xenonpy_sum__sum:fusion_enthalpy,Stoichiometric weighted sum: enthalpy of fusion,0.012816553935408592,0.01281655345347864,,model_feature_importance,19
+Combined,XGBoost,chemical__xenonpy_variance__var:sound_velocity,Composition-weighted variance: speed of sound,0.012536353431642056,0.012536352960248244,,model_feature_importance,20
+Combined,XGBoost,chemical__xenonpy_sum__sum:heat_capacity_mass,Stoichiometric weighted sum: mass-specific heat capacity,0.011548882350325584,0.011548881916062806,,model_feature_importance,21
+Combined,XGBoost,chemical__xenonpy_sum__sum:molar_volume,Stoichiometric weighted sum: molar volume,0.01137026771903038,0.011370267291483896,,model_feature_importance,22
+Combined,XGBoost,chemical__xenonpy_variance__var:num_unfilled,Composition-weighted variance: number of unfilled valence states,0.011074853129684925,0.011074852713246664,,model_feature_importance,23
+Combined,XGBoost,chemical__xenonpy_sum__sum:en_pauling,Stoichiometric weighted sum: electronegativity (Pauling),0.010767738334834576,0.01076773792994449,,model_feature_importance,24
+Combined,XGBoost,chemical__xenonpy_maximum__max:heat_of_formation,Maximum constituent-element: enthalpy of formation,0.010595308616757393,0.010595308218351035,,model_feature_importance,25
+Combined,XGBoost,chemical__xenonpy_average__ave:hhi_r,Composition-weighted mean: HHI of elemental reserves,0.010532242245972157,0.01053224184993723,,model_feature_importance,26
+Combined,XGBoost,chemical__xenonpy_maximum__max:covalent_radius_pyykko,Maximum constituent-element: single-bond covalent radius (Pyykkö),0.010057930834591389,0.010057930456391589,,model_feature_importance,27
+Combined,XGBoost,chemical__xenonpy_average__ave:lattice_constant,Composition-weighted mean: lattice constant,0.009938100352883339,0.009938099979189423,,model_feature_importance,28
+Combined,XGBoost,chemical__xenonpy_average__ave:covalent_radius_pyykko_triple,Composition-weighted mean: triple-bond covalent radius (Pyykkö),0.009839245118200779,0.009839244748224032,,model_feature_importance,29
+Combined,XGBoost,chemical__xenonpy_average__ave:en_ghosh,Composition-weighted mean: electronegativity (Ghosh),0.009765352122485638,0.009765351755287427,,model_feature_importance,30
+Combined,XGBoost,chemical__xenonpy_average__ave:heat_capacity_mass,Composition-weighted mean: mass-specific heat capacity,0.00929218903183937,0.009292188682433108,,model_feature_importance,31
+Combined,XGBoost,chemical__xenonpy_minimum__min:lattice_constant,Minimum constituent-element: lattice constant,0.009005405008792877,0.00900540467017031,,model_feature_importance,32
+Combined,XGBoost,chemical__xenonpy_variance__var:gs_mag_moment,Composition-weighted variance: ground-state DFT magnetic moment,0.008713704533874989,0.008713704206220986,,model_feature_importance,33
+Combined,XGBoost,chemical__xenonpy_sum__sum:lattice_constant,Stoichiometric weighted sum: lattice constant,0.007954632863402367,0.007954632564291087,,model_feature_importance,34
+Combined,XGBoost,chemical__xenonpy_variance__var:gs_est_fcc_latcnt,Composition-weighted variance: estimated fcc lattice parameter,0.007813956588506699,0.00781395629468515,,model_feature_importance,35
+Combined,XGBoost,chemical__xenonpy_average__ave:num_valance,Composition-weighted mean: number of valence electrons,0.007674004416912794,0.007674004128353748,,model_feature_importance,36
+Combined,XGBoost,chemical__xenonpy_variance__var:gs_energy,Composition-weighted variance: ground-state DFT energy per atom,0.007379608694463968,0.007379608416974833,,model_feature_importance,37
+Combined,XGBoost,chemical__xenonpy_average__ave:molar_volume,Composition-weighted mean: molar volume,0.006335143465548754,0.006335143227333755,,model_feature_importance,38
+Combined,XGBoost,chemical__xenonpy_average__ave:gs_energy,Composition-weighted mean: ground-state DFT energy per atom,0.006300888489931822,0.006300888253004883,,model_feature_importance,39
+Combined,XGBoost,chemical__xenonpy_average__ave:electron_affinity,Composition-weighted mean: electron affinity,0.0060006375424563885,0.00600063731681953,,model_feature_importance,40
+Combined,XGBoost,chemical__xenonpy_variance__var:covalent_radius_pyykko_triple,Composition-weighted variance: triple-bond covalent radius (Pyykkö),0.005995580460876226,0.005995580235429525,,model_feature_importance,41
+Combined,XGBoost,chemical__xenonpy_maximum__max:evaporation_heat,Maximum constituent-element: enthalpy of evaporation,0.00572138000279665,0.0057213797876604746,,model_feature_importance,42
+Combined,XGBoost,chemical__xenonpy_variance__var:heat_of_formation,Composition-weighted variance: enthalpy of formation,0.005623262841254473,0.005623262629807713,,model_feature_importance,43
+Combined,XGBoost,chemical__xenonpy_variance__var:num_f_valence,Composition-weighted variance: number of f valence electrons,0.0055653490126132965,0.005565348803344222,,model_feature_importance,44
+Combined,XGBoost,chemical__comp_Ca,Stoichiometric coefficient of Ca (O = 3),0.004757481627166271,0.0047574814482747455,,model_feature_importance,45
+Combined,XGBoost,chemical__xenonpy_average__ave:num_unfilled,Composition-weighted mean: number of unfilled valence states,0.004185139201581478,0.004185139044211256,,model_feature_importance,46
+Combined,XGBoost,chemical__xenonpy_sum__sum:gs_energy,Stoichiometric weighted sum: ground-state DFT energy per atom,0.004051249008625746,0.004051248856290083,,model_feature_importance,47
+Combined,XGBoost,chemical__xenonpy_variance__var:gs_est_bcc_latcnt,Composition-weighted variance: estimated bcc lattice parameter,0.003937746398150921,0.0039377462500832,,model_feature_importance,48
+Combined,XGBoost,chemical__xenonpy_variance__var:hhi_p,Composition-weighted variance: HHI of elemental production,0.00377784320153296,0.0037778430594779424,,model_feature_importance,49
+Combined,XGBoost,chemical__comp_Pr,Stoichiometric coefficient of Pr (O = 3),0.003771406365558505,0.0037714062237455266,,model_feature_importance,50
+Combined,XGBoost,chemical__xenonpy_sum__sum:num_f_valence,Stoichiometric weighted sum: number of f valence electrons,0.0036649398971349,0.0036649397593252896,,model_feature_importance,51
+Combined,XGBoost,required_physical__process_T_final_C,"Final annealing temperature, T_ann (°C)",0.003652725135907531,0.0036527249985572213,,model_feature_importance,52
+Combined,XGBoost,chemical__xenonpy_average__ave:vdw_radius_mm3,Composition-weighted mean: van der Waals radius (MM3),0.003500021528452635,0.003500021396844309,,model_feature_importance,53
+Combined,XGBoost,chemical__xenonpy_variance__var:boiling_point,Composition-weighted variance: boiling temperature,0.003461131826043129,0.0034611316958971395,,model_feature_importance,54
+Combined,XGBoost,chemical__xenonpy_variance__var:vdw_radius,Composition-weighted variance: van der Waals radius,0.00338088464923203,0.0033808845221035065,,model_feature_importance,55
+Combined,XGBoost,chemical__xenonpy_average__ave:atomic_weight,Composition-weighted mean: atomic weight,0.0033554919064044952,0.0033554917802307935,,model_feature_importance,56
+Combined,XGBoost,chemical__xenonpy_variance__var:en_ghosh,Composition-weighted variance: electronegativity (Ghosh),0.003304382087662816,0.0033043819634109533,,model_feature_importance,57
+Combined,XGBoost,chemical__process_route_solid_state,Synthesis route: solid-state,0.003259003395214677,0.00325900327266915,,model_feature_importance,58
+Combined,XGBoost,chemical__comp_Eu,Stoichiometric coefficient of Eu (O = 3),0.003171337768435478,0.0031713376491863676,,model_feature_importance,59
+Combined,XGBoost,chemical__xenonpy_sum__sum:vdw_radius_mm3,Stoichiometric weighted sum: van der Waals radius (MM3),0.0031283358111977577,0.003128335693565613,,model_feature_importance,60
+Combined,XGBoost,chemical__xenonpy_maximum__max:vdw_radius_alvarez,Maximum constituent-element: van der Waals radius (Alvarez),0.0029914490878582,0.0029914489753732902,,model_feature_importance,61
+Combined,XGBoost,chemical__xenonpy_average__ave:num_f_valence,Composition-weighted mean: number of f valence electrons,0.0028015102725476027,0.0028015101672048,,model_feature_importance,62
+Combined,XGBoost,chemical__xenonpy_average__ave:specific_heat,Composition-weighted mean: specific heat at 20 °C,0.002800220623612404,0.002800220518318095,,model_feature_importance,63
+Combined,XGBoost,chemical__xenonpy_variance__var:electron_affinity,Composition-weighted variance: electron affinity,0.0027788477018475533,0.002778847597356912,,model_feature_importance,64
+Combined,XGBoost,chemical__xenonpy_sum__sum:heat_of_formation,Stoichiometric weighted sum: enthalpy of formation,0.0027193017303943634,0.0027193016281427786,,model_feature_importance,65
+Combined,XGBoost,chemical__xenonpy_variance__var:vdw_radius_alvarez,Composition-weighted variance: van der Waals radius (Alvarez),0.002714592730626464,0.0027145926285519475,,model_feature_importance,66
+Combined,XGBoost,chemical__comp_La,Stoichiometric coefficient of La (O = 3),0.002651538932695985,0.0026515388329924265,,model_feature_importance,67
+Combined,XGBoost,chemical__xenonpy_variance__var:c6_gb,Composition-weighted variance: C₆ dispersion coefficient (GB),0.0026255729608237743,0.0026255728620965925,,model_feature_importance,68
+Combined,XGBoost,chemical__xenonpy_average__ave:heat_of_formation,Composition-weighted mean: enthalpy of formation,0.0026195552200078964,0.0026195551215069945,,model_feature_importance,69
+Combined,XGBoost,required_physical__crystallite_size_nm,"Crystallite size, Dcryst (nm)",0.0025958518963307142,0.002595851798721108,,model_feature_importance,70
+Combined,XGBoost,chemical__comp_Dy,Stoichiometric coefficient of Dy (O = 3),0.0025560082867741585,0.002556008190662758,,model_feature_importance,71
+Combined,XGBoost,chemical__xenonpy_average__ave:thermal_conductivity,Composition-weighted mean: thermal conductivity at 25 °C,0.0024336993228644133,0.002433699231352092,,model_feature_importance,72
+Combined,XGBoost,chemical__xenonpy_average__ave:boiling_point,Composition-weighted mean: boiling temperature,0.0023411994334310293,0.002341199345396903,,model_feature_importance,73
+Combined,XGBoost,chemical__xenonpy_maximum__max:Polarizability,Maximum constituent-element: polarizability,0.0022901243064552546,0.0022901242203416626,,model_feature_importance,74
+Combined,XGBoost,chemical__xenonpy_minimum__min:en_allen,Minimum constituent-element: electronegativity (Allen),0.0022204152774065733,0.0022204151939141906,,model_feature_importance,75
+Combined,XGBoost,chemical__xenonpy_sum__sum:electron_affinity,Stoichiometric weighted sum: electron affinity,0.002200658433139324,0.002200658350389841,,model_feature_importance,76
+Combined,XGBoost,chemical__xenonpy_average__ave:gs_volume_per,Composition-weighted mean: ground-state DFT volume per atom,0.002160833915695548,0.0021608338344435525,,model_feature_importance,77
+Combined,XGBoost,chemical__xenonpy_maximum__max:gs_mag_moment,Maximum constituent-element: ground-state DFT magnetic moment,0.002160729607567191,0.0021607295263191178,,model_feature_importance,78
+Combined,XGBoost,chemical__xenonpy_sum__sum:num_unfilled,Stoichiometric weighted sum: number of unfilled valence states,0.0021384339779615402,0.00213843389755183,,model_feature_importance,79
+Combined,XGBoost,chemical__xenonpy_variance__var:atomic_radius,Composition-weighted variance: atomic radius,0.0019454618450254202,0.0019454617718718769,,model_feature_importance,80
+Combined,XGBoost,chemical__xenonpy_variance__var:vdw_radius_mm3,Composition-weighted variance: van der Waals radius (MM3),0.001876849215477705,0.001876849144904144,,model_feature_importance,81
+Combined,XGBoost,chemical__xenonpy_variance__var:specific_heat,Composition-weighted variance: specific heat at 20 °C,0.0016463950742036104,0.00164639501229562,,model_feature_importance,82
+Combined,XGBoost,chemical__xenonpy_average__ave:evaporation_heat,Composition-weighted mean: enthalpy of evaporation,0.0016412759432569146,0.0016412758815414145,,model_feature_importance,83
+Combined,XGBoost,chemical__xenonpy_maximum__max:covalent_radius_cordero,Maximum constituent-element: covalent radius (Cordero),0.0014636386185884476,0.0014636385635524924,,model_feature_importance,84
+Combined,XGBoost,chemical__xenonpy_maximum__max:num_f_unfilled,Maximum constituent-element: number of unfilled f states,0.001463315449655056,0.0014633153946312526,,model_feature_importance,85
+Combined,XGBoost,chemical__xenonpy_sum__sum:evaporation_heat,Stoichiometric weighted sum: enthalpy of evaporation,0.0013956805923953652,0.0013956805399147777,,model_feature_importance,86
+Combined,XGBoost,chemical__xenonpy_sum__sum:en_ghosh,Stoichiometric weighted sum: electronegativity (Ghosh),0.0013361115707084537,0.0013361115204677892,,model_feature_importance,87
+Combined,XGBoost,chemical__xenonpy_sum__sum:sound_velocity,Stoichiometric weighted sum: speed of sound,0.0011367672123014927,0.0011367671695566043,,model_feature_importance,88
+Combined,XGBoost,chemical__xenonpy_variance__var:num_d_unfilled,Composition-weighted variance: number of unfilled d states,0.0,0.0,,model_feature_importance,89
+Combined,XGBoost,required_physical__missingindicator_process_T_final_C,T_ann missing (indicator),0.0,0.0,,model_feature_importance,90
+Combined,XGBoost,chemical__xenonpy_maximum__max:atomic_radius,Maximum constituent-element: atomic radius,0.0,0.0,,model_feature_importance,91
+Combined,XGBoost,chemical__xenonpy_maximum__max:covalent_radius_slater,Maximum constituent-element: covalent radius (Slater),0.0,0.0,,model_feature_importance,92
+Combined,XGBoost,chemical__xenonpy_maximum__max:dipole_polarizability,Maximum constituent-element: dipole polarizability,0.0,0.0,,model_feature_importance,93
+Combined,XGBoost,chemical__xenonpy_maximum__max:gs_volume_per,Maximum constituent-element: ground-state DFT volume per atom,0.0,0.0,,model_feature_importance,94
+Combined,XGBoost,chemical__xenonpy_maximum__max:gs_est_bcc_latcnt,Maximum constituent-element: estimated bcc lattice parameter,0.0,0.0,,model_feature_importance,95
+Combined,XGBoost,chemical__xenonpy_maximum__max:num_d_unfilled,Maximum constituent-element: number of unfilled d states,0.0,0.0,,model_feature_importance,96
+Combined,XGBoost,chemical__xenonpy_maximum__max:vdw_radius,Maximum constituent-element: van der Waals radius,0.0,0.0,,model_feature_importance,97
+Combined,XGBoost,chemical__xenonpy_maximum__max:vdw_radius_mm3,Maximum constituent-element: van der Waals radius (MM3),0.0,0.0,,model_feature_importance,98
+Combined,XGBoost,chemical__xenonpy_minimum__min:atomic_volume,Minimum constituent-element: atomic volume,0.0,0.0,,model_feature_importance,99
+Combined,XGBoost,chemical__xenonpy_minimum__min:icsd_volume,Minimum constituent-element: atomic volume (ICSD),0.0,0.0,,model_feature_importance,100
+Combined,XGBoost,chemical__xenonpy_minimum__min:molar_volume,Minimum constituent-element: molar volume,0.0,0.0,,model_feature_importance,101
+Combined,XGBoost,chemical__xenonpy_minimum__min:vdw_radius_uff,Minimum constituent-element: van der Waals radius (UFF),0.0,0.0,,model_feature_importance,102
+Combined,XGBoost,chemical__xenonpy_minimum__min:atomic_radius,Minimum constituent-element: atomic radius,0.0,0.0,,model_feature_importance,103
