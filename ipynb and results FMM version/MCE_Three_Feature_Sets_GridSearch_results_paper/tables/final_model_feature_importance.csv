@@ -1,0 +1,113 @@
+﻿Feature_set,Model,Feature,Feature_readable,Importance,Relative_importance,Signed_coefficient,Importance_type,Rank
+Stoichiometry,CatBoost,required_physical__magnetic_field_T,"Magnetic field, μ₀H (T)",43.31037871797491,0.4331037871797492,,model_feature_importance,1
+Stoichiometry,CatBoost,required_physical__crystallite_size_nm,"Crystallite size, Dcryst (nm)",12.904619152225079,0.1290461915222508,,model_feature_importance,2
+Stoichiometry,CatBoost,required_physical__process_T_final_C,"Final annealing temperature, T_ann (°C)",9.242198614439795,0.09242198614439796,,model_feature_importance,3
+Stoichiometry,CatBoost,chemical__comp_Mn,Stoichiometric coefficient of Mn (O = 3),6.565959884992007,0.06565959884992008,,model_feature_importance,4
+Stoichiometry,CatBoost,chemical__comp_La,Stoichiometric coefficient of La (O = 3),6.308177656362947,0.06308177656362948,,model_feature_importance,5
+Stoichiometry,CatBoost,chemical__comp_Sr,Stoichiometric coefficient of Sr (O = 3),4.89581142409387,0.04895811424093871,,model_feature_importance,6
+Stoichiometry,CatBoost,chemical__comp_Ba,Stoichiometric coefficient of Ba (O = 3),3.810344825468693,0.038103448254686936,,model_feature_importance,7
+Stoichiometry,CatBoost,chemical__comp_Ca,Stoichiometric coefficient of Ca (O = 3),2.980246978583419,0.029802469785834194,,model_feature_importance,8
+Stoichiometry,CatBoost,chemical__comp_Pr,Stoichiometric coefficient of Pr (O = 3),1.8955544476584565,0.018955544476584568,,model_feature_importance,9
+Stoichiometry,CatBoost,chemical__process_route_sol_gel,Synthesis route: sol-gel,1.5600965700868885,0.015600965700868887,,model_feature_importance,10
+Stoichiometry,CatBoost,chemical__process_route_solid_state,Synthesis route: solid-state,1.2077480726874723,0.012077480726874725,,model_feature_importance,11
+Stoichiometry,CatBoost,required_physical__missingindicator_process_T_final_C,T_ann missing (indicator),0.7747185468432404,0.007747185468432405,,model_feature_importance,12
+Stoichiometry,CatBoost,chemical__comp_Eu,Stoichiometric coefficient of Eu (O = 3),0.6022800364638659,0.00602280036463866,,model_feature_importance,13
+Stoichiometry,CatBoost,chemical__comp_Dy,Stoichiometric coefficient of Dy (O = 3),0.5272677786474024,0.005272677786474025,,model_feature_importance,14
+Stoichiometry,CatBoost,chemical__process_route_other_route,Synthesis route: other,0.5200887154533821,0.005200887154533822,,model_feature_importance,15
+Stoichiometry,CatBoost,chemical__comp_Ni,Stoichiometric coefficient of Ni (O = 3),0.4770487730949445,0.004770487730949445,,model_feature_importance,16
+Stoichiometry,CatBoost,chemical__comp_Na,Stoichiometric coefficient of Na (O = 3),0.3320293241529075,0.003320293241529075,,model_feature_importance,17
+Stoichiometry,CatBoost,chemical__comp_Ag,Stoichiometric coefficient of Ag (O = 3),0.3305492620301339,0.0033054926203013395,,model_feature_importance,18
+Stoichiometry,CatBoost,chemical__comp_Ti,Stoichiometric coefficient of Ti (O = 3),0.3045402662568132,0.0030454026625681323,,model_feature_importance,19
+Stoichiometry,CatBoost,chemical__comp_Bi,Stoichiometric coefficient of Bi (O = 3),0.26240233406887853,0.002624023340688786,,model_feature_importance,20
+Stoichiometry,CatBoost,chemical__comp_K,Stoichiometric coefficient of K (O = 3),0.23139051302809616,0.002313905130280962,,model_feature_importance,21
+Stoichiometry,CatBoost,chemical__comp_Fe,Stoichiometric coefficient of Fe (O = 3),0.18590988218653415,0.0018590988218653418,,model_feature_importance,22
+Stoichiometry,CatBoost,chemical__process_route_unknown,Synthesis route: not stated,0.16592848019781545,0.0016592848019781547,,model_feature_importance,23
+Stoichiometry,CatBoost,chemical__comp_Co,Stoichiometric coefficient of Co (O = 3),0.14325464170256946,0.0014325464170256948,,model_feature_importance,24
+Stoichiometry,CatBoost,chemical__process_route_combustion,Synthesis route: combustion,0.12974894213815183,0.0012974894213815184,,model_feature_importance,25
+Stoichiometry,CatBoost,chemical__comp_Cr,Stoichiometric coefficient of Cr (O = 3),0.10373652854069919,0.001037365285406992,,model_feature_importance,26
+Stoichiometry,CatBoost,chemical__comp_Nd,Stoichiometric coefficient of Nd (O = 3),0.084673453152421,0.0008467345315242101,,model_feature_importance,27
+Stoichiometry,CatBoost,chemical__comp_Pb,Stoichiometric coefficient of Pb (O = 3),0.08057437914873467,0.0008057437914873467,,model_feature_importance,28
+Stoichiometry,CatBoost,chemical__comp_Sm,Stoichiometric coefficient of Sm (O = 3),0.05850202830033382,0.0005850202830033382,,model_feature_importance,29
+Stoichiometry,CatBoost,chemical__comp_Al,Stoichiometric coefficient of Al (O = 3),0.0017483984631402115,1.7483984631402117e-05,,model_feature_importance,30
+Stoichiometry,CatBoost,chemical__comp_In,Stoichiometric coefficient of In (O = 3),0.0010787145473005082,1.0787145473005084e-05,,model_feature_importance,31
+Stoichiometry,CatBoost,chemical__comp_Ho,Stoichiometric coefficient of Ho (O = 3),0.0009826686638289847,9.826686638289848e-06,,model_feature_importance,32
+Stoichiometry,CatBoost,chemical__comp_Gd,Stoichiometric coefficient of Gd (O = 3),0.0004099883452515092,4.099883452515093e-06,,model_feature_importance,33
+Stoichiometry,CatBoost,chemical__comp_Ru,Stoichiometric coefficient of Ru (O = 3),0.0,0.0,,model_feature_importance,34
+XenonPy,CatBoost,required_physical__magnetic_field_T,"Magnetic field, μ₀H (T)",40.95567914671864,0.4095567914671863,,model_feature_importance,1
+XenonPy,CatBoost,required_physical__crystallite_size_nm,"Crystallite size, Dcryst (nm)",13.220845421554884,0.13220845421554883,,model_feature_importance,2
+XenonPy,CatBoost,required_physical__process_T_final_C,"Final annealing temperature, T_ann (°C)",8.955115521719563,0.08955115521719562,,model_feature_importance,3
+XenonPy,CatBoost,chemical__xenonpy_average__ave:num_f_unfilled,Composition-weighted mean: number of unfilled f states,8.353614741889254,0.08353614741889254,,model_feature_importance,4
+XenonPy,CatBoost,chemical__xenonpy_minimum__min:bulk_modulus,Minimum constituent-element: bulk modulus,5.8272093213068725,0.05827209321306872,,model_feature_importance,5
+XenonPy,CatBoost,chemical__xenonpy_minimum__min:en_ghosh,Minimum constituent-element: electronegativity (Ghosh),3.501699108372989,0.03501699108372989,,model_feature_importance,6
+XenonPy,CatBoost,chemical__xenonpy_minimum__min:heat_of_formation,Minimum constituent-element: enthalpy of formation,2.4399821900348524,0.02439982190034852,,model_feature_importance,7
+XenonPy,CatBoost,chemical__process_route_solid_state,Synthesis route: solid-state,2.1396071335483287,0.021396071335483283,,model_feature_importance,8
+XenonPy,CatBoost,chemical__xenonpy_minimum__min:icsd_volume,Minimum constituent-element: atomic volume (ICSD),2.0148493201118853,0.02014849320111885,,model_feature_importance,9
+XenonPy,CatBoost,chemical__process_route_sol_gel,Synthesis route: sol-gel,1.9926919131326584,0.01992691913132658,,model_feature_importance,10
+XenonPy,CatBoost,chemical__xenonpy_maximum__max:bulk_modulus,Maximum constituent-element: bulk modulus,1.8292140596449915,0.018292140596449912,,model_feature_importance,11
+XenonPy,CatBoost,required_physical__missingindicator_process_T_final_C,T_ann missing (indicator),1.70889687261051,0.0170889687261051,,model_feature_importance,12
+XenonPy,CatBoost,chemical__xenonpy_sum__sum:num_s_valence,Stoichiometric weighted sum: number of s valence electrons,1.370407983237823,0.01370407983237823,,model_feature_importance,13
+XenonPy,CatBoost,chemical__xenonpy_minimum__min:vdw_radius_uff,Minimum constituent-element: van der Waals radius (UFF),1.169480106180608,0.011694801061806077,,model_feature_importance,14
+XenonPy,CatBoost,chemical__xenonpy_sum__sum:num_s_unfilled,Stoichiometric weighted sum: number of unfilled s states,0.9311814320019264,0.009311814320019263,,model_feature_importance,15
+XenonPy,CatBoost,chemical__xenonpy_minimum__min:atomic_volume,Minimum constituent-element: atomic volume,0.8622466537020165,0.008622466537020163,,model_feature_importance,16
+XenonPy,CatBoost,chemical__xenonpy_average__ave:num_s_valence,Composition-weighted mean: number of s valence electrons,0.805757487293301,0.008057574872933009,,model_feature_importance,17
+XenonPy,CatBoost,chemical__process_route_other_route,Synthesis route: other,0.5951261728243945,0.0059512617282439445,,model_feature_importance,18
+XenonPy,CatBoost,chemical__xenonpy_minimum__min:num_s_valence,Minimum constituent-element: number of s valence electrons,0.439337458870785,0.004393374588707849,,model_feature_importance,19
+XenonPy,CatBoost,chemical__xenonpy_maximum__max:num_s_unfilled,Maximum constituent-element: number of unfilled s states,0.36729601868637723,0.0036729601868637717,,model_feature_importance,20
+XenonPy,CatBoost,chemical__xenonpy_minimum__min:density,Minimum constituent-element: density at 295 K,0.23349132856771426,0.002334913285677142,,model_feature_importance,21
+XenonPy,CatBoost,chemical__process_route_combustion,Synthesis route: combustion,0.1430555506344886,0.0014305555063448857,,model_feature_importance,22
+XenonPy,CatBoost,chemical__xenonpy_maximum__max:specific_heat,Maximum constituent-element: specific heat at 20 °C,0.07485926506260278,0.0007485926506260276,,model_feature_importance,23
+XenonPy,CatBoost,chemical__xenonpy_maximum__max:heat_capacity_mass,Maximum constituent-element: mass-specific heat capacity,0.0683557922925621,0.0006835579229256209,,model_feature_importance,24
+Combined,CatBoost,required_physical__magnetic_field_T,"Magnetic field, μ₀H (T)",40.051994076800256,0.4005199407680027,,model_feature_importance,1
+Combined,CatBoost,required_physical__crystallite_size_nm,"Crystallite size, Dcryst (nm)",8.337377519026036,0.08337377519026039,,model_feature_importance,2
+Combined,CatBoost,required_physical__process_T_final_C,"Final annealing temperature, T_ann (°C)",6.188671649080426,0.06188671649080428,,model_feature_importance,3
+Combined,CatBoost,chemical__xenonpy_variance__var:bulk_modulus,Composition-weighted variance: bulk modulus,3.6760947131574024,0.03676094713157403,,model_feature_importance,4
+Combined,CatBoost,chemical__xenonpy_variance__var:electron_affinity,Composition-weighted variance: electron affinity,2.9669933613430297,0.029669933613430306,,model_feature_importance,5
+Combined,CatBoost,chemical__xenonpy_average__ave:gs_energy,Composition-weighted mean: ground-state DFT energy per atom,2.870739237219569,0.028707392372195696,,model_feature_importance,6
+Combined,CatBoost,chemical__xenonpy_variance__var:evaporation_heat,Composition-weighted variance: enthalpy of evaporation,2.395526437615603,0.023955264376156037,,model_feature_importance,7
+Combined,CatBoost,chemical__xenonpy_variance__var:vdw_radius_mm3,Composition-weighted variance: van der Waals radius (MM3),2.3159953869042536,0.023159953869042543,,model_feature_importance,8
+Combined,CatBoost,chemical__xenonpy_sum__sum:heat_capacity_mass,Stoichiometric weighted sum: mass-specific heat capacity,1.9714372015645545,0.01971437201564555,,model_feature_importance,9
+Combined,CatBoost,chemical__xenonpy_maximum__max:thermal_conductivity,Maximum constituent-element: thermal conductivity at 25 °C,1.9230396812819268,0.019230396812819274,,model_feature_importance,10
+Combined,CatBoost,chemical__xenonpy_sum__sum:thermal_conductivity,Stoichiometric weighted sum: thermal conductivity at 25 °C,1.850575926512274,0.018505759265122747,,model_feature_importance,11
+Combined,CatBoost,chemical__xenonpy_variance__var:icsd_volume,Composition-weighted variance: atomic volume (ICSD),1.652537858141914,0.016525378581419142,,model_feature_importance,12
+Combined,CatBoost,chemical__xenonpy_variance__var:hhi_p,Composition-weighted variance: HHI of elemental production,1.5270692702964195,0.0152706927029642,,model_feature_importance,13
+Combined,CatBoost,chemical__xenonpy_average__ave:heat_of_formation,Composition-weighted mean: enthalpy of formation,1.3509602402187617,0.01350960240218762,,model_feature_importance,14
+Combined,CatBoost,chemical__process_route_solid_state,Synthesis route: solid-state,1.201338330565283,0.012013383305652834,,model_feature_importance,15
+Combined,CatBoost,required_physical__missingindicator_process_T_final_C,T_ann missing (indicator),1.1964885375589582,0.011964885375589585,,model_feature_importance,16
+Combined,CatBoost,chemical__comp_La,Stoichiometric coefficient of La (O = 3),1.0929624958141637,0.01092962495814164,,model_feature_importance,17
+Combined,CatBoost,chemical__comp_Sr,Stoichiometric coefficient of Sr (O = 3),1.0674617223907878,0.010674617223907881,,model_feature_importance,18
+Combined,CatBoost,chemical__xenonpy_minimum__min:molar_volume,Minimum constituent-element: molar volume,1.0282564661117242,0.010282564661117245,,model_feature_importance,19
+Combined,CatBoost,chemical__xenonpy_average__ave:num_d_unfilled,Composition-weighted mean: number of unfilled d states,0.961332220382217,0.009613322203822173,,model_feature_importance,20
+Combined,CatBoost,chemical__comp_Ca,Stoichiometric coefficient of Ca (O = 3),0.9447265889765786,0.009447265889765789,,model_feature_importance,21
+Combined,CatBoost,chemical__xenonpy_average__ave:num_f_unfilled,Composition-weighted mean: number of unfilled f states,0.9306773370581929,0.009306773370581932,,model_feature_importance,22
+Combined,CatBoost,chemical__process_route_sol_gel,Synthesis route: sol-gel,0.8002066116774877,0.00800206611677488,,model_feature_importance,23
+Combined,CatBoost,chemical__xenonpy_sum__sum:num_unfilled,Stoichiometric weighted sum: number of unfilled valence states,0.7850196788005637,0.007850196788005638,,model_feature_importance,24
+Combined,CatBoost,chemical__xenonpy_variance__var:num_d_unfilled,Composition-weighted variance: number of unfilled d states,0.769058706411687,0.007690587064116873,,model_feature_importance,25
+Combined,CatBoost,chemical__xenonpy_sum__sum:num_s_valence,Stoichiometric weighted sum: number of s valence electrons,0.7061460698881603,0.007061460698881605,,model_feature_importance,26
+Combined,CatBoost,chemical__xenonpy_average__ave:num_unfilled,Composition-weighted mean: number of unfilled valence states,0.6608598145388294,0.006608598145388295,,model_feature_importance,27
+Combined,CatBoost,chemical__xenonpy_minimum__min:heat_capacity_mass,Minimum constituent-element: mass-specific heat capacity,0.658992837873124,0.006589928378731242,,model_feature_importance,28
+Combined,CatBoost,chemical__xenonpy_minimum__min:en_ghosh,Minimum constituent-element: electronegativity (Ghosh),0.6445654899548163,0.0064456548995481654,,model_feature_importance,29
+Combined,CatBoost,chemical__xenonpy_minimum__min:specific_heat,Minimum constituent-element: specific heat at 20 °C,0.6381021064041449,0.006381021064041451,,model_feature_importance,30
+Combined,CatBoost,chemical__xenonpy_average__ave:num_s_unfilled,Composition-weighted mean: number of unfilled s states,0.6216362877648899,0.0062163628776489,,model_feature_importance,31
+Combined,CatBoost,chemical__xenonpy_minimum__min:atomic_radius,Minimum constituent-element: atomic radius,0.6214253952845267,0.006214253952845268,,model_feature_importance,32
+Combined,CatBoost,chemical__xenonpy_maximum__max:num_f_unfilled,Maximum constituent-element: number of unfilled f states,0.5943976283896705,0.005943976283896707,,model_feature_importance,33
+Combined,CatBoost,chemical__xenonpy_minimum__min:bulk_modulus,Minimum constituent-element: bulk modulus,0.5410691664160905,0.005410691664160906,,model_feature_importance,34
+Combined,CatBoost,chemical__xenonpy_variance__var:num_f_unfilled,Composition-weighted variance: number of unfilled f states,0.4693034914298863,0.0046930349142988645,,model_feature_importance,35
+Combined,CatBoost,chemical__xenonpy_maximum__max:bulk_modulus,Maximum constituent-element: bulk modulus,0.46228044289043696,0.004622804428904371,,model_feature_importance,36
+Combined,CatBoost,chemical__xenonpy_maximum__max:num_valance,Maximum constituent-element: number of valence electrons,0.3752336441132678,0.003752336441132679,,model_feature_importance,37
+Combined,CatBoost,chemical__xenonpy_minimum__min:icsd_volume,Minimum constituent-element: atomic volume (ICSD),0.3749576279018864,0.003749576279018865,,model_feature_importance,38
+Combined,CatBoost,chemical__xenonpy_minimum__min:heat_of_formation,Minimum constituent-element: enthalpy of formation,0.3440069438331626,0.003440069438331627,,model_feature_importance,39
+Combined,CatBoost,chemical__xenonpy_minimum__min:num_valance,Minimum constituent-element: number of valence electrons,0.30416749488102757,0.0030416749488102767,,model_feature_importance,40
+Combined,CatBoost,chemical__process_route_other_route,Synthesis route: other,0.291687722765401,0.0029168772276540107,,model_feature_importance,41
+Combined,CatBoost,chemical__xenonpy_variance__var:num_s_valence,Composition-weighted variance: number of s valence electrons,0.2600119785057051,0.002600119785057052,,model_feature_importance,42
+Combined,CatBoost,chemical__xenonpy_variance__var:num_s_unfilled,Composition-weighted variance: number of unfilled s states,0.24061978302249504,0.002406197830224951,,model_feature_importance,43
+Combined,CatBoost,chemical__xenonpy_minimum__min:atomic_volume,Minimum constituent-element: atomic volume,0.22817916443613992,0.0022817916443613998,,model_feature_importance,44
+Combined,CatBoost,chemical__xenonpy_maximum__max:hhi_r,Maximum constituent-element: HHI of elemental reserves,0.21822539633061264,0.002182253963306127,,model_feature_importance,45
+Combined,CatBoost,chemical__xenonpy_minimum__min:num_s_valence,Minimum constituent-element: number of s valence electrons,0.15891430262891987,0.0015891430262891992,,model_feature_importance,46
+Combined,CatBoost,chemical__process_route_combustion,Synthesis route: combustion,0.14068030806772897,0.00140680308067729,,model_feature_importance,47
+Combined,CatBoost,chemical__xenonpy_maximum__max:specific_heat,Maximum constituent-element: specific heat at 20 °C,0.13557804016431924,0.0013557804016431927,,model_feature_importance,48
+Combined,CatBoost,chemical__xenonpy_minimum__min:vdw_radius_uff,Minimum constituent-element: van der Waals radius (UFF),0.12776724479408957,0.001277672447940896,,model_feature_importance,49
+Combined,CatBoost,chemical__xenonpy_maximum__max:num_s_unfilled,Maximum constituent-element: number of unfilled s states,0.09925351923983047,0.000992535192398305,,model_feature_importance,50
+Combined,CatBoost,chemical__xenonpy_minimum__min:density,Minimum constituent-element: density at 295 K,0.0906449028915815,0.0009064490289158153,,model_feature_importance,51
+Combined,CatBoost,chemical__comp_Bi,Stoichiometric coefficient of Bi (O = 3),0.08113566449217022,0.0008113566449217024,,model_feature_importance,52
+Combined,CatBoost,chemical__xenonpy_maximum__max:heat_capacity_mass,Maximum constituent-element: mass-specific heat capacity,0.033498467207914884,0.00033498467207914893,,model_feature_importance,53
+Combined,CatBoost,chemical__process_route_unknown,Synthesis route: not stated,0.020117808979085067,0.00020117808979085074,,model_feature_importance,54
